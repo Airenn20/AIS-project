@@ -1,0 +1,164 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background: url('background.png') no-repeat center center/cover;
+    color: #fff;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    margin: 80px 20px 60px 20px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.3rem;
+    color: #d0d0eb;
+}
+
+/* Services Section */
+.services {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    flex-wrap: wrap;
+    padding: 0 20px 70px 20px;
+}
+
+.service-card {
+    background-color: rgba(43, 44, 60, 0.95);
+    border-radius: 20px;
+    width: 220px;
+    height: 220px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    text-align: center;
+    border: 2px solid transparent;
+
+    /* Animation */
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        border 0.35s ease,
+        background 0.35s ease;
+}
+
+.service-card img {
+    width: 90px;
+    height: 90px;
+}
+
+.service-card span {
+    font-weight: bold;
+    font-size: 1.1rem;
+    letter-spacing: 0.5px;
+}
+
+/* Hover Effect */
+.service-card:hover {
+    transform: translateY(-12px) scale(1.03);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.35);
+    border: 2px solid #9088ff;
+    background-color: rgba(55, 56, 80, 0.95);
+}
+
+/* Ensure <a> looks like a card */
+.services a.service-card {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* About Section */
+.about-section {
+    width: 100%;
+    max-width: 850px;
+    margin: 80px auto;
+    text-align: center;
+    color: white;
+    padding: 25px;
+}
+
+.about-section h2 {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
+
+.about-section p {
+    font-size: 1.15rem;
+    line-height: 1.7;
+    margin-bottom: 25px;
+    opacity: 0.9;
+}
+/* FORM CONTAINER */
+.form-container {
+    max-width: 700px;       /* limits size */
+    width: 90%;
+    margin: 50px auto;      /* centers form */
+    background: rgba(255, 255, 255, 0.15);
+    padding: 30px;
+    border-radius: 15px;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+
+/* TITLES */
+.form-container h2 {
+    text-align: left;
+    margin-bottom: 8px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #fff;
+}
+
+/* INPUT FIELDS */
+.form-container input,
+.form-container select,
+.form-container textarea {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 8px;
+    background: rgba(255,255,255,0.85);
+    font-size: 1rem;
+    color: #333;
+    outline: none;
+}
+
+/* TEXTAREA */
+.form-container textarea {
+    height: 130px;
+    resize: none;
+}
+
+/* BUTTON */
+.form-container button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    background: #6a67ff;
+    color: #fff;
+    font-size: 1.1rem;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.form-container button:hover {
+    background: #554ff2;
+}

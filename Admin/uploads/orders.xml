@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<orders>
+  <order>
+    <order_id>ORD_TARPAULIN_1765129707_2238</order_id>
+    <user_id>USER_1765129612_7650</user_id>
+    <order_type>tarpaulin</order_type>
+    <file_path>uploads/1765129707_BusinessCardIcon.jpg</file_path>
+    <details>
+      <size>3x4 feet</size>
+      <material>Vinyl</material>
+      <finishing>With Grommets</finishing>
+      <quantity>1</quantity>
+    </details>
+    <status>Pending</status>
+    <created_at>2025-12-07 18:48:27</created_at>
+  </order>
+  <order>
+    <order_id>ORD_STICKERS_1765130015_3327</order_id>
+    <user_id>USER_1765129972_3116</user_id>
+    <order_type>stickers</order_type>
+    <file_path>uploads/1765130015_BusinessCardIcon.jpg</file_path>
+    <details>
+      <sticker_type>Rectangle</sticker_type>
+      <size>4x4 inches</size>
+      <material>Matte Vinyl</material>
+      <quantity>1</quantity>
+    </details>
+    <status>Pending</status>
+    <created_at>2025-12-07 18:53:35</created_at>
+  </order>
+  <order>
+    <order_id>ORD_BUSINESS_CARDS_1765132514_6741</order_id>
+    <user_id>USER_1765129972_3116</user_id>
+    <order_type>business_cards</order_type>
+    <file_path>uploads/1765132514_WIN_20240917_13_34_44_Pro.jpg</file_path>
+    <details>
+      <size>Square (2.5 x 2.5 inches)</size>
+      <paper_type>Premium Glossy</paper_type>
+      <finish>Glossy Lamination</finish>
+      <print_side>Single-sided</print_side>
+      <quantity>50</quantity>
+    </details>
+    <total_price>250.00</total_price>
+    <status>Pending</status>
+    <created_at>2025-12-07 19:35:14</created_at>
+  </order>
+  <order>
+    <order_id>ORD_DOCUMENT_1765292342_7825</order_id>
+    <user_id>USER_1765292233_6495</user_id>
+    <order_type>document</order_type>
+    <file_path>uploads/1765292342_RTM_Table (1).docx</file_path>
+    <details>
+      <paper_size>A3</paper_size>
+      <print_type>Colored</print_type>
+      <print_side>Double-sided</print_side>
+      <copies>5</copies>
+    </details>
+    <total_price>20.00</total_price>
+    <status>Pending</status>
+    <created_at>2025-12-09 15:59:02</created_at>
+  </order>
+  <order>
+    <order_id>ORD_TARPAULIN_1765292377_5350</order_id>
+    <user_id>USER_1765292233_6495</user_id>
+    <order_type>tarpaulin</order_type>
+    <file_path>uploads/1765292377_Screenshot 2024-11-28 225422.png</file_path>
+    <details>
+      <size>6x8 feet</size>
+      <material>Canvas</material>
+      <finishing>With Rope</finishing>
+      <quantity>2</quantity>
+    </details>
+    <total_price>2240.00</total_price>
+    <status>Pending</status>
+    <created_at>2025-12-09 15:59:37</created_at>
+  </order>
+  <order>
+    <order_id>ORD_STICKERS_1765292412_9270</order_id>
+    <user_id>USER_1765292233_6495</user_id>
+    <order_type>stickers</order_type>
+    <file_path>uploads/1765292412_Screenshot 2024-11-28 225422.png</file_path>
+    <details>
+      <sticker_type>Oval</sticker_type>
+      <size>4x4 inches</size>
+      <material>Weatherproof</material>
+      <quantity>4</quantity>
+    </details>
+    <total_price>42.00</total_price>
+    <status>Pending</status>
+    <created_at>2025-12-09 16:00:12</created_at>
+  </order>
+  <order>
+    <order_id>ORD_BUSINESS_CARDS_1765292441_8447</order_id>
+    <user_id>USER_1765292233_6495</user_id>
+    <order_type>business_cards</order_type>
+    <file_path>uploads/1765292441_Screenshot 2024-11-28 225422.png</file_path>
+    <details>
+      <size>Slim (3.5 x 1.5 inches)</size>
+      <paper_type>Linen</paper_type>
+      <finish>Embossed</finish>
+      <print_side>Double-sided</print_side>
+      <quantity>500</quantity>
+    </details>
+    <total_price>5040.00</total_price>
+    <status>Pending</status>
+    <created_at>2025-12-09 16:00:41</created_at>
+  </order>
+</orders>

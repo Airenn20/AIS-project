@@ -1,0 +1,148 @@
+<!-- Logout Confirmation Modal -->
+<div id="logoutModal" class="modal">
+    <div class="modal-content logout-modal">
+        <div class="logout-icon">👋</div>
+        <h2>Are You Sure?</h2>
+        <p>You are about to logout from your account. Your session will be ended.</p>
+        <div class="logout-modal-buttons">
+            <button class="btn-cancel" id="cancelLogout">Cancel</button>
+            <button class="btn-logout" id="confirmLogout">Yes, Logout</button>
+        </div>
+    </div>
+</div>
+
+<style>
+.logout-modal {
+    text-align: center;
+    padding: 40px 30px;
+    max-width: 400px;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+.logout-icon {
+    font-size: 48px;
+    margin-bottom: 20px;
+    animation: wave 0.5s ease-in-out;
+}
+
+@keyframes wave {
+    0%, 100% { transform: rotate(0deg); }
+    25% { transform: rotate(-10deg); }
+    75% { transform: rotate(10deg); }
+}
+
+.logout-modal h2 {
+    margin: 15px 0;
+    color: #333;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.logout-modal p {
+    color: #666;
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+
+.logout-modal-buttons {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.btn-cancel, .btn-logout {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-cancel {
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+.btn-cancel:hover {
+    background-color: #e0e0e0;
+    transform: translateY(-2px);
+}
+
+.btn-logout {
+    background-color: #ff4444;
+    color: white;
+}
+
+.btn-logout:hover {
+    background-color: #cc0000;
+    transform: translateY(-2px);
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal-content {
+    background-color: #fff;
+    margin: 10% auto;
+    padding: 20px;
+    border-radius: 8px;
+    width: 90%;
+}
+</style>
+
+<script>
+// Logout Modal Logic
+const logoutModal = document.getElementById('logoutModal');
+const logoutBtn = document.querySelector('.logout-btn');
+const cancelLogoutBtn = document.getElementById('cancelLogout');
+const confirmLogoutBtn = document.getElementById('confirmLogout');
+
+// Open logout modal when logout button is clicked
+if (logoutBtn) {
+    logoutBtn.addEventListener('click', function(e) {
+        e.preventDefault();
+        logoutModal.style.display = 'block';
+    });
+}
+
+// Cancel logout
+if (cancelLogoutBtn) {
+    cancelLogoutBtn.addEventListener('click', function() {
+        logoutModal.style.display = 'none';
+    });
+}
+
+// Confirm logout
+if (confirmLogoutBtn) {
+    confirmLogoutBtn.addEventListener('click', function() {
+        // Redirect to Logout.php
+        window.location.href = 'Logout.php';
+    });
+}
+
+// Close modal when clicking outside
+window.addEventListener('click', function(e) {
+    if (e.target === logoutModal) {
+        logoutModal.style.display = 'none';
+    }
+});
+
+// Close modal with Escape key
+document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape' && logoutModal.style.display === 'block') {
+        logoutModal.style.display = 'none';
+    }
+});
+</script>
